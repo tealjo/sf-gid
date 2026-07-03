@@ -1,0 +1,11 @@
+[package]
+name = "sf-gid"
+version = "0.1.0"
+edition = "2021"
+
+[dependencies]
+clap = { version = "4.6.1", features = ["derive"] }
+crossterm = "0.29.0"
+git2 = "0.21.0"
+ratatui = "0.30.0"
+tokio = { version = "1.52.3", features = ["full"] }
