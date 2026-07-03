@@ -1,0 +1,25 @@
+# will have compiled files and executables
+/target/
+
+# Remove Cargo.lock from git if it is not a binary project (e.g. a library)
+# More information here https://doc.rust-lang.org/cargo/guide/cargo-toml-vs-cargo-lock.html
+# /Cargo.lock
+
+# These are always ignored by Cargo so don't need to be listed here
+# **/.cargo/
+# **/.rustc_info.json
+
+# rust-analyzer
+.rust-analyzer/
+
+# Editors and IDEs
+.idea/
+.vscode/
+*.iml
+*.swp
+*.swo
+*~
+
+# Operating System files
+.DS_Store
+thumbs.db
